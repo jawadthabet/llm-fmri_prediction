@@ -221,3 +221,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Exclude raw data and large NumPy feature matrices
+*.npy
+*.tar.gz
+*.nii.gz
+data/
+output_RR/
+
