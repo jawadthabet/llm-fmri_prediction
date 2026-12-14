@@ -1,137 +1,182 @@
 import numpy as np
 import pandas as pd
 from pathlib import Path
-from scipy.stats import ttest_rel, PearsonRConstantInputWarning
+import sys
 import warnings
-warnings.filterwarnings("ignore", category=PearsonRConstantInputWarning)
+warnings.filterwarnings("ignore")
 
-from sklearn.linear_model import Ridge
+import matplotlib
+matplotlib.use('Agg')
+import matplotlib.pyplot as plt
+import seaborn as sns
+from scipy.stats import ttest_rel
+from sklearn.decomposition import PCA
+from sklearn.linear_model import RidgeCV
 from sklearn.model_selection import KFold
 from sklearn.preprocessing import StandardScaler
 
-# 1. Load TR-aligned LLM feature matrices (475, 1536)
-affair_X = np.load("data/affair_tr_features.npy")
-paranoia_X = np.load("data/paranoia_tr_features.npy")
+BASE_DIR = Path(__file__).resolve().parent
 
-print(f"Loaded Affair LLM features shape: {affair_X.shape}")
-print(f"Loaded Paranoia LLM features shape: {paranoia_X.shape}")
+def find_path(filename):
+    for p in [BASE_DIR / filename, BASE_DIR / "data" / filename]:
+        if p.exists():
+            return p
+    matches = list(BASE_DIR.rglob(filename))
+    if matches:
+        return matches
+    raise FileNotFoundError(f"Could not locate '{filename}' in {BASE_DIR}")
 
-# 2. Read Subject IDs
 def load_subject_ids(file_path):
     with open(file_path, "r") as f:
         content = f.read()
     import re
-    subs = re.findall(r"sub-\d+", content)
-    return sorted(list(set(subs)))
+    return sorted(list(set(re.findall(r"sub-\d+", content))))
 
-affair_subs = load_subject_ids("affair_ids.txt")
-paranoia_subs = load_subject_ids("paranoia_ids.txt")
-
-print(f"Found {len(affair_subs)} Affair subjects and {len(paranoia_subs)} Paranoia subjects.")
-
-# 3. Locate network files directory
-net_dir = Path("data/03_network_data_native")
-if not net_dir.exists():
-    net_dir = list(Path("data").rglob("03_network_data_native"))
+affair_subs = load_subject_ids(find_path("affair_ids.txt"))
+paranoia_subs = load_subject_ids(find_path("paranoia_ids.txt"))
+net_dir = find_path("03_network_data_native")
 
 all_files = list(net_dir.glob("*.npy"))
 sample_sub = affair_subs[0]
-net_names = []
-for f in all_files:
-    if f.name.startswith(sample_sub):
-        net_name = f.name.replace(f"{sample_sub}_", "").replace("_network_data.npy", "")
-        net_names.append(net_name)
+net_names = sorted(list(set([
+    f.name.replace(f"{sample_sub}_", "").replace("_network_data.npy", "")
+    for f in all_files if f.name.startswith(sample_sub)
+])))
 
-net_names = sorted(net_names)
-print(f"Identified {len(net_names)} networks in atlas:\n", net_names)
+TARGET_LAYERS = [6, 12, 18, 24]
+ALPHAS = [100.0, 10000.0]
+N_TAPS = 5  # 5-tap FIR delays: 0s, 1.5s, 3.0s, 4.5s, 6.0s
 
-# 4. Cross-Validated Ridge Evaluation Function
-def evaluate_ridge_prediction(X_mat, Y_mat, n_splits=5, alpha=100.0):
-    kf = KFold(n_splits=n_splits, shuffle=False)
-    n_trs, n_parcels = Y_mat.shape
-    y_pred = np.zeros_like(Y_mat)
+def build_fir_features(X, n_taps=N_TAPS):
+    n_samples, n_dim = X.shape
+    X_fir = np.zeros((n_samples, n_taps * n_dim))
+    for tap in range(n_taps):
+        shifted = np.zeros_like(X)
+        if tap == 0:
+            shifted = X.copy()
+        else:
+            shifted[tap:] = X[:-tap]
+            shifted[:tap] = X[:1]
+        X_fir[:, tap * n_dim:(tap + 1) * n_dim] = shifted
+    return X_fir
+
+def evaluate_fir_pca_vectorized(affair_X, paranoia_X, net_name, variance_cutoff=0.95):
+    affair_fir = build_fir_features(affair_X, n_taps=N_TAPS)
+    paranoia_fir = build_fir_features(paranoia_X, n_taps=N_TAPS)
     
-    for train_idx, test_idx in kf.split(X_mat):
-        scaler_X = StandardScaler()
-        X_train = scaler_X.fit_transform(X_mat[train_idx])
-        X_test = scaler_X.transform(X_mat[test_idx])
+    # 95% Variance PCA on FIR features
+    scaler_aff = StandardScaler()
+    X_aff_scaled = scaler_aff.fit_transform(affair_fir)
+    pca_aff = PCA(n_components=variance_cutoff, svd_solver='full')
+    X_aff_pca = pca_aff.fit_transform(X_aff_scaled)
+    
+    scaler_par = StandardScaler()
+    X_par_scaled = scaler_par.fit_transform(paranoia_fir)
+    pca_par = PCA(n_components=variance_cutoff, svd_solver='full')
+    X_par_pca = pca_par.fit_transform(X_par_scaled)
+    
+    affair_Y_list = [np.load(net_dir / f"{sub}_{net_name}_network_data.npy").T for sub in affair_subs if (net_dir / f"{sub}_{net_name}_network_data.npy").exists()]
+    paranoia_Y_list = [np.load(net_dir / f"{sub}_{net_name}_network_data.npy").T for sub in paranoia_subs if (net_dir / f"{sub}_{net_name}_network_data.npy").exists()]
+    
+    kf = KFold(n_splits=5, shuffle=False)
+    
+    def run_cv(X_feat, Y_list):
+        n_subs = len(Y_list)
+        if n_subs == 0: return np.array([])
+        n_parcels = Y_list[0].shape[1]
         
-        scaler_Y = StandardScaler()
-        Y_train = scaler_Y.fit_transform(Y_mat[train_idx])
+        Y_stacked = np.hstack(Y_list)
+        y_pred_stacked = np.zeros_like(Y_stacked)
         
-        model = Ridge(alpha=alpha)
-        model.fit(X_train, Y_train)
-        
-        y_pred[test_idx] = model.predict(X_test)
-        
-    # Compute mean Pearson r across parcels
-    corrs = []
-    for p in range(n_parcels):
-        r = np.corrcoef(Y_mat[:, p], y_pred[:, p])[0, 1]
-        if not np.isnan(r):
-            corrs.append(r)
+        for train_idx, test_idx in kf.split(X_feat):
+            scaler_X = StandardScaler()
+            X_tr = scaler_X.fit_transform(X_feat[train_idx])
+            X_te = scaler_X.transform(X_feat[test_idx])
             
-    return np.mean(corrs) if corrs else 0.0
+            scaler_Y = StandardScaler()
+            Y_tr = scaler_Y.fit_transform(Y_stacked[train_idx])
+            
+            model = RidgeCV(alphas=ALPHAS)
+            model.fit(X_tr, Y_tr)
+            y_pred_stacked[test_idx] = model.predict(X_te)
+            
+        sub_r_list = []
+        for s in range(n_subs):
+            sub_Y = Y_stacked[:, s * n_parcels:(s + 1) * n_parcels]
+            sub_pred = y_pred_stacked[:, s * n_parcels:(s + 1) * n_parcels]
+            corrs = []
+            for p in range(n_parcels):
+                r_mat = np.corrcoef(sub_Y[:, p], sub_pred[:, p])
+                r = r_mat[0, 1]
+                if not np.isnan(r):
+                    corrs.append(r)
+            if corrs:
+                sub_r_list.append(np.mean(corrs))
+        return np.array(sub_r_list)
 
-# 5. Run Matched vs. Swapped Encoding Test Across Networks
-print("\n" + "=" * 60)
-print("RUNNING MATCHED VS. SWAPPED ENCODING MODEL TEST")
-print("=" * 60)
-
-results = []
-
-for net in net_names:
-    r_matched_all = []
-    r_swapped_all = []
+    r_aff_matched = run_cv(X_aff_pca, affair_Y_list)
+    r_aff_swapped = run_cv(X_par_pca, affair_Y_list)
     
-    # Process Affair Group
-    for sub in affair_subs:
-        fpath = net_dir / f"{sub}_{net}_network_data.npy"
-        if not fpath.exists():
-            continue
-        brain_Y = np.load(fpath).T
-        
-        r_match = evaluate_ridge_prediction(affair_X, brain_Y)
-        r_swap = evaluate_ridge_prediction(paranoia_X, brain_Y)
-        
-        r_matched_all.append(r_match)
-        r_swapped_all.append(r_swap)
-        
-    # Process Paranoia Group
-    for sub in paranoia_subs:
-        fpath = net_dir / f"{sub}_{net}_network_data.npy"
-        if not fpath.exists():
-            continue
-        brain_Y = np.load(fpath).T
-        
-        r_match = evaluate_ridge_prediction(paranoia_X, brain_Y)
-        r_swap = evaluate_ridge_prediction(affair_X, brain_Y)
-        
-        r_matched_all.append(r_match)
-        r_swapped_all.append(r_swap)
-        
-    r_matched_all = np.array(r_matched_all)
-    r_swapped_all = np.array(r_swapped_all)
+    r_par_matched = run_cv(X_par_pca, paranoia_Y_list)
+    r_par_swapped = run_cv(X_aff_pca, paranoia_Y_list)
+    
+    r_matched_all = np.concatenate([r_aff_matched, r_par_matched])
+    r_swapped_all = np.concatenate([r_aff_swapped, r_par_swapped])
     
     delta_r = r_matched_all - r_swapped_all
-    mean_match = np.mean(r_matched_all)
-    mean_swap = np.mean(r_swapped_all)
-    mean_delta = np.mean(delta_r)
-    
     t_stat, p_val = ttest_rel(r_matched_all, r_swapped_all)
     
-    results.append({
-        "Network": net,
-        "r_matched": mean_match,
-        "r_swapped": mean_swap,
-        "delta_r": mean_delta,
-        "t_stat": t_stat,
-        "p_value": p_val
-    })
-    
-    print(f"Network: {net:<15} | Matched r: {mean_match:.4f} | Swapped r: {mean_swap:.4f} | Delta r: {mean_delta:+.4f} | p-val: {p_val:.4f}")
+    return np.mean(r_matched_all), np.mean(r_swapped_all), np.mean(delta_r), p_val
 
-# 6. Summary DataFrame
-df_res = pd.DataFrame(results).sort_values(by="delta_r", ascending=False)
-df_res.to_csv("data/encoding_results_summary.csv", index=False)
-print("\nSaved encoding results summary to data/encoding_results_summary.csv")
+all_layer_results = []
+
+for lyr in TARGET_LAYERS:
+    print("\n" + "=" * 65)
+    print(f"EVALUATING LAYER {lyr:02d} (5-TAP FIR + VECTORIZED 95% PCA + RIDGECV)")
+    print("=" * 65)
+    
+    affair_X = np.load(BASE_DIR / f"affair_tr_features_layer{lyr}.npy")
+    paranoia_X = np.load(BASE_DIR / f"paranoia_tr_features_layer{lyr}.npy")
+    
+    for net in net_names:
+        mean_match, mean_swap, mean_delta, p_val = evaluate_fir_pca_vectorized(affair_X, paranoia_X, net)
+        
+        all_layer_results.append({
+            "Layer": lyr,
+            "Network": net,
+            "r_matched": mean_match,
+            "r_swapped": mean_swap,
+            "delta_r": mean_delta,
+            "p_value": p_val
+        })
+        
+        print(f"L{lyr:02d} | Net: {net:<12} | Matched r: {mean_match:.4f} | Swapped r: {mean_swap:.4f} | Delta r: {mean_delta:+.4f} | p: {p_val:.4f}")
+
+df_all = pd.DataFrame(all_layer_results)
+out_csv = BASE_DIR / "data/fir_pca_vectorized_encoding_results.csv"
+if not out_csv.parent.exists():
+    out_csv = BASE_DIR / "fir_pca_vectorized_encoding_results.csv"
+df_all.to_csv(out_csv, index=False)
+print(f"\nSaved FIR + Vectorized 95% PCA summary to {out_csv}")
+
+# IN-CODE LOCAL PLOTTING
+print("Generating local plot...")
+pivot_delta = df_all.pivot(index="Network", columns="Layer", values="delta_r")
+pivot_p = df_all.pivot(index="Network", columns="Layer", values="p_value")
+
+fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(14, 8))
+sns.heatmap(pivot_delta, annot=True, fmt="+.4f", cmap="vlag", center=0, ax=ax1, cbar_kws={"label": "Delta r"})
+ax1.set_title("Delta r (Matched - Swapped)")
+ax1.set_xlabel("Transformer Layer")
+
+sns.heatmap(pivot_p, annot=True, fmt=".3f", cmap="Blues_r", vmin=0, vmax=0.5, ax=ax2, cbar_kws={"label": "p-value"})
+ax2.set_title("p-values (Paired t-test)")
+ax2.set_xlabel("Transformer Layer")
+
+fig.suptitle("Multi-Tap FIR + 95% PCA Encoding Model Results", fontsize=14, fontweight="bold", y=0.98)
+plt.tight_layout()
+
+plot_out = BASE_DIR / "fir_pca_results_plot.png"
+plt.savefig(plot_out, dpi=200, bbox_inches="tight")
+plt.close()
+print(f"Saved local figure to {plot_out}")
