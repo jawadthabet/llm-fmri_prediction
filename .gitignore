@@ -226,6 +226,5 @@ __marimo__/
 *.npy
 *.tar.gz
 *.nii.gz
-data/
 output_RR/
 
