@@ -1,0 +1,357 @@
+Layer,Segment_ID,Onset_Sec,Segment_Text,X_Delta_Magnitude,Cosine_Dissimilarity
+12,1,0.0,"When the phone rang, the gray-haired man asked the girl, with quite some little deference, if she would rather for any reason he didn't answer it. ",3.7587459034918624,0.007205576768888888
+12,2,7.5,"The girl heard him as if from a distance, and turned her face toward him, one eyeÑon the side of the lightÑclosed tight, her open eye very, however disingenuously, large, and so blue as to appear almost violet.",1.880941640520119,0.0019886995496484327
+12,3,20.9,"The grayhaired man asked her to hurry up,",1.8230892622244887,0.001632924139207755
+12,4,23.5,and she raised up on her right forearm just quickly enough so that the movement didn't quite look perfunctory.,1.9510526823227075,0.001994855876018864
+12,5,29.8,She cleared her hair back from her forehead with her left hand ,2.196866610790448,0.002692300839892625
+12,6,34.6,"and said, ""God. I don't know. I mean what do you think?"" ",1.7106035322494104,0.0015732659087213385
+12,7,39.6,"The gray-haired man said he didn't see that it made a helluva lot of difference one way or the other, ",1.5332675012321872,0.0011509733881202911
+12,8,45.2,"and slipped his left hand under the girl's supporting arm, above the elbow, working his fingers up, making room for them between the warm surfaces of her upper arm and chest wall.",1.382920577810466,0.0010558532780050867
+12,9,55.6,He reached for the phone with his right hand.  ,1.3369191884733844,0.000894132435249051
+12,10,58.3,"""Hello?"" he said resonantly into the phone.",1.2783039868666166,0.0008146245600835766
+12,11,62.7,The girl stayed propped up on her forearm and watched him. ,1.40373014929806,0.0010610230616710514
+12,12,66.1,"Her eyes, more just open than alert or speculative, reflected chiefly their own size and color.",1.0996191039168333,0.0006920972318854579
+12,13,72.4,"A man's voiceÑstone dead, yet somehow rudely, almost obscenely quickened for the occasionÑcame through at the other end:",1.1533511619523393,0.0006902052045158665
+12,14,80.0,"""Lee? Did I wake you?""",0.9708042497376967,0.0005777993414796678
+12,15,81.7,"The gray-haired man glanced briefly left, at the girl.",0.8421947882423542,0.0003828016400331258
+12,16,85.4," ""Who's that?"" he asked. ""Arthur?""",0.8988412125310106,0.0004254787158867919
+12,17,88.4,"""YeahÑI wake you?""",0.8784868633623224,0.0003465914405157977
+12,18,89.9,"""No, no. I'm in bed, reading. ",1.0003520497278584,0.00046353887373906666
+12,19,92.4,"Anything wrong?""",1.0411749205028091,0.0005534125494490172
+12,20,93.76,"""The reason I called, Lee, did you happen to notice when Joanie was leaving? ",0.789220815904751,0.00036567999169651033
+12,21,98.2,"Did you happen to notice if she left with the Ellenbogens, by any chance?""",0.8217238910956962,0.00039965635241238456
+12,22,101.9,"The gray-haired man looked left again, but high this time, away from the girl, ",0.7429700942062875,0.000304463277126632
+12,23,106.4,"who was now watching him rather like a young, blue-eyed Irish policeman. ",0.7140042985288759,0.0003028765123222754
+12,24,110.0,"""No, I didn't, Arthur,"" he said,",0.702937848572454,0.0002472218368837857
+12,25,113.3,"his eyes on the far, dim end of the room, where the wall met the ceiling.",0.8237226111007031,0.0003531650005903497
+12,26,117.5,"""Uh, didn't she leave with you?""",0.936645038560725,0.00037515418209527196
+12,27,119.0,"""No. Christ. ",0.8459431871934615,0.00032771127842151637
+12,28,120.5,"You didn't see her leave at all, then?""",0.8175907454653455,0.0003820084573796789
+12,29,122.8,"""Well, no, as a matter of fact, I didn't, Arthur,"" the gray-haired man said. ",0.8251758311574268,0.00035712854591061214
+12,30,127.8,"""Why? What's up? Joanie lost?""",0.8061486430644329,0.00024006923339253694
+12,31,130.0,"""Oh, Christ. Who knows? I don't know.",0.7668968830661712,0.00025188450632559106
+12,32,132.7,You know her when she gets all tanked up and rarin' to go.,0.7289368448896171,0.0002582374778294927
+12,33,136.2,"I don't know. She may have justÑ""",0.7541416544041346,0.00026742544254187983
+12,34,137.8,"""You call the Ellenbogens?"" the gray-haired man asked.",0.7451364496880315,0.0002597608064077994
+12,35,141.6,"""Yeah, yeah. They're not home yet.",0.785571863763949,0.00029743366078871514
+12,36,143.3,"I don't know. Christ,",0.8602088140140751,0.0003690225749014009
+12,37,144.9,I'm not even sure she left with them. ,0.8096293968539612,0.0003348277422579038
+12,38,146.8,I know one thing. I know one goddamn thing.,0.8006674431635199,0.00031880490477927587
+12,39,149.5,I'm through beating my brains out.,0.8429725660322476,0.00032637258674450553
+12,40,151.0,I mean it. I really mean it this time.,0.8698291760970573,0.00030102299036099955
+12,41,152.7,I'm through.,0.9235439183536436,0.00037497920042617316
+12,42,153.5,Five years.,0.8493945118900879,0.0003924958451348992
+12,43,155.1,"""All right, all right, try to take it a little easy, now, Arthur,"" the gray-haired man said.",0.7486521140492649,0.00032036697625525967
+12,44,161.5,"He turned and gave the girl a sign, with two fingers near his mouth, that he wanted a cigarette.",0.6799046470395391,0.0002846743745386515
+12,45,166.6,"""In the first place, if I know the Ellenbogens, they probably all hopped in a cab and went down to the Village for a couple of hours. All three of them'll probably bargeÑ""",0.696319050230696,0.0003039052642868872
+12,46,176.1,"""I have a feeling she went to work on some bastard in the kitchen. I just have a feeling.",0.7039969809657678,0.0002930087327846498
+12,47,180.9,She always starts necking some bastard in the kitchen when she gets tanked up. ,0.688504219324753,0.00025531730703717836
+12,48,185.5,"I'm through. I swear to God I mean it this time. Five goddamnÑ""",0.5895761458896968,0.00019120011526430059
+12,49,189.8,"""Where are you now, Arthur?"" the gray-haired man asked. ""Home?"" ",0.5908719283215651,0.00020234570049920686
+12,50,194.0,He straightened his back so that the girl could reach behind him for the cigarettes. ,0.7679637898648991,0.0003004691319333508
+12,51,199.4,"""Yeah. Home. ",0.8677947280342266,0.0003149944310735231
+12,52,200.9,"Home sweet home. Christ.""",0.8342469682742255,0.00036852261244243084
+12,53,202.9,"""Look, Arthur. You want my advice?"" he said.",0.8116248468066597,0.0003634954505217595
+12,54,206.6,"Absently, he took his left hand out from between the girl's upper arm and chest wall.",0.6602302902425237,0.00022473784932294794
+12,55,211.2,"""Get in bed and relax.",0.6776857810855577,0.00023439251882606538
+12,56,213.0,"Tell the truth. Is it going to do you any good to sit around and stew?""",0.7286803208869538,0.0002904748764819831
+12,57,217.8,"""Yeah, I know.",0.8319842124313696,0.0003285894051326399
+12,58,219.1,"I wouldn't even worry, for Chrissake, but you can't trust her!",0.716659003740627,0.00028388736540215415
+12,59,223.0,"I swear to God. I swear to God you can't.""",0.6282378164297882,0.00022151546665231484
+12,60,225.8,The gray-haired man turned his head to see what the girl was doing.,0.5706117914572681,0.00016926030780237133
+12,61,230.0,She had picked up the ashtray and was putting it between them. ,0.5267561928857198,0.00014286008743835676
+12,62,233.3,"""You know what I do? You know what I do? ",0.530609178289043,0.0001448449599172156
+12,63,236.34,"I'm ashamed toÑI'm ashamed to tell you, but you know what I very nearly goddamn do every night? When I get home?",0.46612657622295534,0.00012550377662101653
+12,64,244.5,"You want to know?""",0.6287346691785176,0.00019210937258340444
+12,65,245.7,"""Arthur, listen, this isn'tÑ""",0.607703899424336,0.00018396601393422252
+12,66,247.2,"""Wait a secondÑI'll tell ya,",0.6007925615625813,0.00015962867696778238
+12,67,248.8,God damn it.,0.5975705624041412,0.0001652405778788483
+12,68,250.7, I practically have to keep myself from opening every goddam closet door in the apartmentÑI swear to God.,0.5723580803583234,0.00021523142312152022
+12,69,255.4," Every night I come home, I half expect to find a bunch of bastards hiding all over the place.""",0.600769220526073,0.00023436868347959106
+12,70,261.0,"""All right. All right.",0.6421862091784487,0.00024368509631761404
+12,71,263.0,"Let's try to take it a little easy, Arthur,"" the gray-haired man said. ",0.7209442891529373,0.0003030188620147071
+12,72,266.5,"He turned his head toward the girl, perhaps to show her how forbearing, even stoic, his countenance was. ",0.6207067453407445,0.0002099032705217644
+12,73,274.1,But the girl missed seeing it.,0.7745343341943848,0.000309631112815086
+12,74,276.3,"She had just overturned the ashtray with her knee and was rapidly, with her fingers, brushing the spilled ashes into a little pick-up pile;",0.7243203117089102,0.0003113049212203345
+12,75,283.6,her eyes looked up at him a second too late.,0.5923854033914814,0.0001873143407227218
+12,76,286.9,"""In the first place,"" he said into the phone, ""I've told you many, many times, Arthur, that's exactly where you make your biggest mistake.",0.5253451938445425,0.00016448949106773192
+12,77,296.7,You know what you do? You actually go out of your way to torture yourself. ,0.5848729080625585,0.00015600743203372235
+12,78,301.7,"As a matter of fact, you actually inspire JoanieÑ""",0.7118114761435401,0.00017307421978859003
+12,79,305.1,He broke off. ,0.7115898736897928,0.0001981165992325784
+12,80,306.6,"""You're bloody lucky she's a wonderful kid.",0.5918608682709984,0.0002053709131805507
+12,81,309.2,I mean it.,0.49278480368801586,0.00013169410753843813
+12,82,310.2,"You give that kid absolutely no credit for having any good tasteÑor brains, for Chrissake, for that matterÑ"" ",0.49278480368801586,0.00013169410753843813
+12,83,318.0,"""Brains. Jesus, if you knew how funny that was. ",0.5606836733341709,0.00018596875472526309
+12,84,320.1, She thinks she's a goddamn intellectual.,0.5778911910186939,0.00020589928562956641
+12,85,323.1,"And, that's the funny part, that's the hilarious part.",0.4699694851263222,0.00012984293268308855
+12,86,325.3,"She reads the theatrical page, and she watches television till she's practically blindÑso she's an intellectual.",0.47982762725171496,0.00012251172384170061
+12,87,331.2,You know who I'm married to?,0.6159673440365823,0.0001769058616187813
+12,88,333.6,"I'm married to the greatest living undeveloped, undiscovered actress, novelist, psychoanalyst, and all-around goddam unappreciated celebrity-genius in New York.",0.4871312146932392,0.00014291323323260366
+12,89,341.9,"You didn't know that, did you? ",0.5443383272402392,0.00017585291016678864
+12,90,343.8,"Christ, it's so funny I could cut my throat.""",0.46806932592570916,0.00012913151547572221
+12,91,346.2,"""In the first place,"" the gray-haired man said, and slowly moved his hand and then caressed a little lock that rested on the girlÕs forehand, ",0.49040717544523843,0.0001614716855228293
+12,92,354.8,"""for a hell of an intelligent guy, you're about as tactless as it's humanly possible to be.""",0.6038243446348126,0.0002064123409338814
+12,93,361.5,"""We're mismated, that's all.",0.5767136338156779,0.0001277383121236486
+12,94,365.6,That's the whole simple story.,0.6219230987685589,0.00015011397119502057
+12,95,367.7,We're just mismated as hell. ,0.6451398634653169,0.00020073462501557504
+12,96,370.4,She doesn't respect me.,0.6158551446848837,0.00018875509653498712
+12,97,371.7,"She doesn't even love me, for God's sake. ",0.5978086481430952,0.00017856206401963468
+12,98,373.7,"She bought me a suit once,",0.6032492017126314,0.00018128660740540647
+12,99,375.5,with her own money.,0.5928546140240512,0.00018381034885561753
+12,100,377.2,"I tell you about that?""",0.5952291477997083,0.00020425198513934761
+12,101,378.5,"""No, IÑ"" The gray-haired man listened another moment.",0.5606884289395963,0.0001809390267047961
+12,102,381.8,"Then, abruptly, he turned toward the girl. ",0.5754146387703423,0.0001891491747388526
+12,103,384.4,"The look he gave her, though only glancing, fully informed her what was suddenly going on at the other end of the phone. ",0.5988128745438128,0.00022159526093037396
+12,104,390.7,"""Now, Arthur, listen. I say this in all sincerity. Will you get undressed and get in bed, like a good guy? And relax? ",0.4834096803821146,0.0001380928223023397
+12,105,399.8,"Joanie will probably be there in about two minutes.""",0.5399512882129415,0.00015810544034633445
+12,106,403.4,"He listened. ""Arthur? You hear me?""",0.6124112131478903,0.00017778653059397076
+12,107,407.6,"""Yeah. I hear you.",0.516696817385772,0.00013350192427363794
+12,108,411.0,Listen. I've kept you awake all night anyway.,0.42625727067504243,8.082689300514811e-05
+12,109,415.0,Could I come over to your place for a drink?,0.44144672870708185,8.335860043096055e-05
+12,110,417.9,"Would you mind?""",0.4753381290302653,0.00011421768030678292
+12,111,418.8,"The gray-haired man straightened his back and placed the flat of his free hand on the top of his head, and said, ",0.4605018900878055,0.00013007485460259094
+12,112,425.6,"""Now, do you mean?""",0.500792235354795,0.00012296698627944913
+12,113,427.6,"""Yeah. I mean if it's all right with you.",0.45812605396203526,9.158508102191654e-05
+12,114,430.9,I'll only stay a minute.,0.4309492932108529,8.317501947963102e-05
+12,115,432.2,I'd just like to sit down somewhere andÑI don't know.,0.43021180415223764,9.283381941715962e-05
+12,116,436.2,"Would it be all right?""",0.5077353544916818,0.00010072161896529375
+12,117,437.1,"""Yeah, uh,",0.49898290850426685,9.580350221216616e-05
+12,118,438.6,"but the point is I don't think you should, Arthur,"" the gray-haired man said, lowering his hand from his head.",0.42798621133304915,8.532283334083957e-05
+12,119,445.5,"""I mean you're, you're more than welcome to come,",0.5862300129640025,0.00016736138684370072
+12,120,448.8,but I honestly think you should just sit tight and relax till Joanie waltzes in.,0.4707161458955342,0.00010344007610743611
+12,121,454.0,"What you want to be, you want to be right there on the spot when she waltzes in.",0.4485944930576178,0.00010842516360554111
+12,122,460.3,"Am I right, or not?""",0.5277056886285415,0.00013670717081189684
+12,123,462.4,"""Yeah. I don't know. I swear to God, I don't know.""",0.4688693692500563,0.0001285166725011333
+12,124,467.2,"""Well, I do, I honestly do,"" the gray-haired man said.",0.5454574521107121,0.00016199601890937165
+12,125,471.1,"""Look. Why don't you hop in bed now, and relax, and then later, if you feel like it, give me a ring. I mean if you feel like talking.",0.5598155909736421,0.00018620333185770388
+12,126,478.6,And don't worry. That's the main thing. Hear me?,0.5658061204464345,0.00014256046818846477
+12,127,482.0,"Will you do that now?""",0.7877037710734626,0.0002391379811287342
+12,128,483.4,"""All right.""",0.6983351837594289,0.0002163312898172398
+12,129,485.6,"The gray-haired man continued for a moment to hold the phone to his ear, then lowered it into its cradle.",0.5232615845269208,0.00016196912367671956
+12,130,492.2,"""What did he say?"" the girl immediately asked him. ",0.5232615845269208,0.00016196912367671956
+12,131,497.7,"He picked his cigarette out of the ashtrayÑthat is, selected it from an accumulation of smoked and half-smoked cigarettes. He dragged on it and said,",0.5232615845269208,0.00016196912367671956
+12,132,506.9,"""He wanted to come over for a drink.""",0.5232615845269208,0.00016196912367671956
+12,133,509.7,"""God! ",0.5232615845269208,0.00016196912367671956
+12,134,511.0,"What did you say?"" said the girl.",0.5232615845269208,0.00016196912367671956
+12,135,513.4,"""You heard me,"" the gray-haired man said,",0.5232615845269208,0.00016196912367671956
+12,136,516.5,and looked at her.,0.5232615845269208,0.00016196912367671956
+12,137,517.3,"""You were wonderful. Absolutely marvellous,"" the girl said, watching him. ",0.5232615845269208,0.00016196912367671956
+12,138,523.8,"""Well,"" the gray-haired man said, ""it's a tough situation.",0.5232615845269208,0.00016196912367671956
+12,139,527.5,"I don't know how marvelous I was.""",0.5232615845269208,0.00016196912367671956
+12,140,530.0,"""You were, you were wonderful,"" the girl said. ",0.5232615845269208,0.00016196912367671956
+12,141,533.8,"The gray-haired man looked at her. ""Well, it's a very, very tough situation. The guy's obviously going through absoluteÑ""",0.5232615845269208,0.00016196912367671956
+12,142,542.2,The phone suddenly rang.,0.5232615845269208,0.00016196912367671956
+12,143,543.6,"The gray-haired man said ""Christ!""",0.5232615845269208,0.00016196912367671956
+12,144,546.0,but picked it up before the second ring.,0.5232615845269208,0.00016196912367671956
+12,145,548.3,"""Hello?"" he said into it.",0.5232615845269208,0.00016196912367671956
+12,146,550.0,"""Lee? Were you asleep?""",0.5232615845269208,0.00016196912367671956
+12,147,551.6,"""No, uh, no.""",0.5232615845269208,0.00016196912367671956
+12,148,554.0,"""Listen, I just thought you'd want to know. Joanie just barged in.""",0.5232615845269208,0.00016196912367671956
+12,149,558.2,"""What?"" said the gray-haired man,",0.5232615845269208,0.00016196912367671956
+12,150,561.5," and bridged his left hand over his eyes, though the light was behind him.",0.5232615845269208,0.00016196912367671956
+12,151,565.8,"""Yeah, she just barged in. About ten seconds after I spoke to you.",0.5232615845269208,0.00016196912367671956
+12,152,570.2, I just thought I'd give you a ring while she's in the john.,0.5232615845269208,0.00016196912367671956
+12,153,573.8,"Listen, thanks a million, Lee. I mean it.",0.5232615845269208,0.00016196912367671956
+12,154,576.4,"You weren't asleep, were you?""",0.5232615845269208,0.00016196912367671956
+12,155,578.3,"""No, no, I was justÑNo, no,"" the gray-haired man said,",0.5232615845269208,0.00016196912367671956
+12,156,584.2,leaving his fingers bridged over his eyes.,0.5232615845269208,0.00016196912367671956
+12,157,586.5,He cleared his throat.,0.5232615845269208,0.00016196912367671956
+12,158,587.7,"""Yeah. What happened was, apparently Leona got stinking and then had a goddam crying jag, and Bob wanted Joanie to go out and grab a drink with them somewhere.",0.5232615845269208,0.00016196912367671956
+12,159,601.9,"Anyway, so she's home.",0.5232615845269208,0.00016196912367671956
+12,160,603.7,"What a rat race. Honest to God, I think it's this goddamn New York. ",0.5232615845269208,0.00016196912367671956
+12,161,608.0,"What I think maybe we'll do, if everything goes along all right, we'll get ourselves a little place in Connecticut maybe.",0.5232615845269208,0.00016196912367671956
+12,162,614.6," Not too far out, necessarily, but far enough that we can lead a normal goddamn life. ",0.5232615845269208,0.00016196912367671956
+12,163,621.0,"I mean she's crazy about plants and all that stuff. She'd probably go mad if she had a garden, if she had her own goddam garden and stuff.",0.5232615845269208,0.00016196912367671956
+12,164,627.8,Know what I mean? ,0.5232615845269208,0.00016196912367671956
+12,165,629.1,I meanÑexcept youÑwho do we know in New York except a bunch of neurotics?,0.5232615845269208,0.00016196912367671956
+12,166,633.5,It's bound to undermine even a normal person sooner or later. ,0.5232615845269208,0.00016196912367671956
+12,167,637.2,"Know what I mean?""",0.5232615845269208,0.00016196912367671956
+12,168,638.8,"""Listen, Arthur,"" the gray-haired man interrupted,",0.5232615845269208,0.00016196912367671956
+12,169,642.6,"taking his hand away from his face,",0.5232615845269208,0.00016196912367671956
+12,170,644.1,"""I have a helluva headache all of a sudden. I don't know where I got the, the bloody thing from.",0.5232615845269208,0.00016196912367671956
+12,171,650.0,You mind if we cut this short?,0.5232615845269208,0.00016196912367671956
+12,172,651.8,"I'll talk to you in the morningÑall right?"" He listened for another moment, then hung up.",0.5232615845269208,0.00016196912367671956
+12,173,656.3,"Again the girl immediately spoke to him, but he didn't answer her.",0.5232615845269208,0.00016196912367671956
+12,174,661.0,"He picked a burning cigaretteÑthe girl'sÑout of the ashtray and started to bring it to his mouth,",0.5232615845269208,0.00016196912367671956
+12,175,665.5,but it slipped out of his fingers. ,0.5232615845269208,0.00016196912367671956
+12,176,667.3,"The girl tried to help him retrieve it before anything was burned,",0.5232615845269208,0.00016196912367671956
+12,177,670.2,"but he told her to just sit still, for Chrissake,",0.5232615845269208,0.00016196912367671956
+12,178,673.5,and she pulled back her hand.,0.5232615845269208,0.00016196912367671956
+18,1,0.0,"When the phone rang, the gray-haired man asked the girl, with quite some little deference, if she would rather for any reason he didn't answer it. ",5.141009810396679,0.007330563069449458
+18,2,7.5,"The girl heard him as if from a distance, and turned her face toward him, one eyeÑon the side of the lightÑclosed tight, her open eye very, however disingenuously, large, and so blue as to appear almost violet.",3.0135168984603578,0.0025983994095191637
+18,3,20.9,"The grayhaired man asked her to hurry up,",2.601644120973562,0.0018363170528213162
+18,4,23.5,and she raised up on her right forearm just quickly enough so that the movement didn't quite look perfunctory.,2.532822971283731,0.0017994556725089428
+18,5,29.8,She cleared her hair back from her forehead with her left hand ,2.936291968227729,0.00233593582040994
+18,6,34.6,"and said, ""God. I don't know. I mean what do you think?"" ",2.2174256624590645,0.0014300476102760418
+18,7,39.6,"The gray-haired man said he didn't see that it made a helluva lot of difference one way or the other, ",2.009343539129886,0.0010473600484567137
+18,8,45.2,"and slipped his left hand under the girl's supporting arm, above the elbow, working his fingers up, making room for them between the warm surfaces of her upper arm and chest wall.",1.8471892800705487,0.0009815544385566866
+18,9,55.6,He reached for the phone with his right hand.  ,1.885699196438124,0.0009608581792104331
+18,10,58.3,"""Hello?"" he said resonantly into the phone.",1.7919068196874346,0.0009105696311353939
+18,11,62.7,The girl stayed propped up on her forearm and watched him. ,1.7831966940827655,0.0008869715667865763
+18,12,66.1,"Her eyes, more just open than alert or speculative, reflected chiefly their own size and color.",1.5209827194498324,0.0006239779621396657
+18,13,72.4,"A man's voiceÑstone dead, yet somehow rudely, almost obscenely quickened for the occasionÑcame through at the other end:",1.4997018805288749,0.0005932141984861805
+18,14,80.0,"""Lee? Did I wake you?""",1.4224026372543035,0.0005569717605676261
+18,15,81.7,"The gray-haired man glanced briefly left, at the girl.",1.3517049154160468,0.0004835190952699649
+18,16,85.4," ""Who's that?"" he asked. ""Arthur?""",1.362693108444965,0.0005041278875559385
+18,17,88.4,"""YeahÑI wake you?""",1.313079415032513,0.00042607924012927345
+18,18,89.9,"""No, no. I'm in bed, reading. ",1.5607105251111655,0.0006380053315272841
+18,19,92.4,"Anything wrong?""",1.7725134225497499,0.0008113705893487144
+18,20,93.76,"""The reason I called, Lee, did you happen to notice when Joanie was leaving? ",1.20794680480005,0.00039324263286816263
+18,21,98.2,"Did you happen to notice if she left with the Ellenbogens, by any chance?""",1.122292948105063,0.0003322210598403578
+18,22,101.9,"The gray-haired man looked left again, but high this time, away from the girl, ",1.0162978183658384,0.0002644987204820648
+18,23,106.4,"who was now watching him rather like a young, blue-eyed Irish policeman. ",1.1097652517715535,0.00031224923376460545
+18,24,110.0,"""No, I didn't, Arthur,"" he said,",1.1387953038172116,0.0002989943113325122
+18,25,113.3,"his eyes on the far, dim end of the room, where the wall met the ceiling.",1.226055280944944,0.00036580934369853657
+18,26,117.5,"""Uh, didn't she leave with you?""",1.2789153173955863,0.0003560664577250128
+18,27,119.0,"""No. Christ. ",1.184638111940088,0.00032271296712244046
+18,28,120.5,"You didn't see her leave at all, then?""",1.1362087911787129,0.0003563509214632443
+18,29,122.8,"""Well, no, as a matter of fact, I didn't, Arthur,"" the gray-haired man said. ",1.14487560902535,0.00035461639801850355
+18,30,127.8,"""Why? What's up? Joanie lost?""",1.1672439190204713,0.0002882232312838018
+18,31,130.0,"""Oh, Christ. Who knows? I don't know.",1.0847772772513768,0.0002730418839158218
+18,32,132.7,You know her when she gets all tanked up and rarin' to go.,1.076499464772563,0.0002711566766807246
+18,33,136.2,"I don't know. She may have justÑ""",1.0960769961725378,0.00025665509675298903
+18,34,137.8,"""You call the Ellenbogens?"" the gray-haired man asked.",1.079341168764807,0.0002502035420812454
+18,35,141.6,"""Yeah, yeah. They're not home yet.",1.1906187358480098,0.0003251303699013941
+18,36,143.3,"I don't know. Christ,",1.2207877246393468,0.00035733698536422054
+18,37,144.9,I'm not even sure she left with them. ,1.099229988810579,0.0003005910253579547
+18,38,146.8,I know one thing. I know one goddamn thing.,1.0931409529209652,0.00029394468331359985
+18,39,149.5,I'm through beating my brains out.,1.1510797603462866,0.00031454987304790905
+18,40,151.0,I mean it. I really mean it this time.,1.405875334072356,0.00044705934378047596
+18,41,152.7,I'm through.,1.6572549664120189,0.0006664865877339943
+18,42,153.5,Five years.,1.3938826888544384,0.0005559450737152583
+18,43,155.1,"""All right, all right, try to take it a little easy, now, Arthur,"" the gray-haired man said.",1.1455824018959677,0.00035377591083103345
+18,44,161.5,"He turned and gave the girl a sign, with two fingers near his mouth, that he wanted a cigarette.",1.1616917858569884,0.0003709006355260058
+18,45,166.6,"""In the first place, if I know the Ellenbogens, they probably all hopped in a cab and went down to the Village for a couple of hours. All three of them'll probably bargeÑ""",0.9570385765398478,0.0002699357976410077
+18,46,176.1,"""I have a feeling she went to work on some bastard in the kitchen. I just have a feeling.",1.197081558568699,0.00038788124353628106
+18,47,180.9,She always starts necking some bastard in the kitchen when she gets tanked up. ,1.3061640349973636,0.00043710492063497863
+18,48,185.5,"I'm through. I swear to God I mean it this time. Five goddamnÑ""",1.1167784848732774,0.00031611081396692997
+18,49,189.8,"""Where are you now, Arthur?"" the gray-haired man asked. ""Home?"" ",1.0258985352345162,0.00029128808557746244
+18,50,194.0,He straightened his back so that the girl could reach behind him for the cigarettes. ,1.2479046377329803,0.00037168378551530323
+18,51,199.4,"""Yeah. Home. ",1.480145555935233,0.0005176872329055726
+18,52,200.9,"Home sweet home. Christ.""",1.3665314856898707,0.0005293949728801817
+18,53,202.9,"""Look, Arthur. You want my advice?"" he said.",1.1127591463987494,0.0003304177002423729
+18,54,206.6,"Absently, he took his left hand out from between the girl's upper arm and chest wall.",0.9722548567903925,0.00025932699375866286
+18,55,211.2,"""Get in bed and relax.",1.0544398669774777,0.00031976975781655703
+18,56,213.0,"Tell the truth. Is it going to do you any good to sit around and stew?""",1.22042580521752,0.0003929643442651676
+18,57,217.8,"""Yeah, I know.",1.5309822260430077,0.0005824337938770685
+18,58,219.1,"I wouldn't even worry, for Chrissake, but you can't trust her!",1.4191899577810771,0.0005534165702073915
+18,59,223.0,"I swear to God. I swear to God you can't.""",1.0650939343783534,0.0003007002706290063
+18,60,225.8,The gray-haired man turned his head to see what the girl was doing.,0.9450250942541553,0.00023020109552779333
+18,61,230.0,She had picked up the ashtray and was putting it between them. ,0.8156676732138223,0.000164997864078531
+18,62,233.3,"""You know what I do? You know what I do? ",0.8498326911235806,0.0001727755305279318
+18,63,236.34,"I'm ashamed toÑI'm ashamed to tell you, but you know what I very nearly goddamn do every night? When I get home?",0.8933027945697151,0.00020115475235615854
+18,64,244.5,"You want to know?""",1.8247082006632456,0.000847173960090597
+18,65,245.7,"""Arthur, listen, this isn'tÑ""",1.6714926562664085,0.0007095903041512974
+18,66,247.2,"""Wait a secondÑI'll tell ya,",1.3428083687516739,0.0004137240773671724
+18,67,248.8,God damn it.,1.1026587980784857,0.00026256072802022246
+18,68,250.7, I practically have to keep myself from opening every goddam closet door in the apartmentÑI swear to God.,0.9879248330875224,0.00029135180824063633
+18,69,255.4," Every night I come home, I half expect to find a bunch of bastards hiding all over the place.""",1.0318079034463739,0.00033500971991462514
+18,70,261.0,"""All right. All right.",1.3463994194550435,0.000459040331354188
+18,71,263.0,"Let's try to take it a little easy, Arthur,"" the gray-haired man said. ",1.4495521345414073,0.0005159177658911052
+18,72,266.5,"He turned his head toward the girl, perhaps to show her how forbearing, even stoic, his countenance was. ",1.1868843561249933,0.0003507455438518936
+18,73,274.1,But the girl missed seeing it.,1.2885494763743368,0.00040758902538081304
+18,74,276.3,"She had just overturned the ashtray with her knee and was rapidly, with her fingers, brushing the spilled ashes into a little pick-up pile;",1.21656682547529,0.00042221060485386763
+18,75,283.6,her eyes looked up at him a second too late.,1.03995271223761,0.0002694984935938856
+18,76,286.9,"""In the first place,"" he said into the phone, ""I've told you many, many times, Arthur, that's exactly where you make your biggest mistake.",0.9286254183422518,0.00021603160702362727
+18,77,296.7,You know what you do? You actually go out of your way to torture yourself. ,1.011202455957378,0.00024374929983335126
+18,78,301.7,"As a matter of fact, you actually inspire JoanieÑ""",1.112855340651898,0.00026367412061970946
+18,79,305.1,He broke off. ,1.0446153906339863,0.0002649003873122502
+18,80,306.6,"""You're bloody lucky she's a wonderful kid.",0.956748107552195,0.0002641766885253712
+18,81,309.2,I mean it.,0.9391084542585407,0.00021658476894714784
+18,82,310.2,"You give that kid absolutely no credit for having any good tasteÑor brains, for Chrissake, for that matterÑ"" ",0.9391084542585407,0.00021658476894714784
+18,83,318.0,"""Brains. Jesus, if you knew how funny that was. ",1.010713436346915,0.0002645718929930041
+18,84,320.1, She thinks she's a goddamn intellectual.,0.9873698504868521,0.0002644036730837425
+18,85,323.1,"And, that's the funny part, that's the hilarious part.",0.8938360603800215,0.0002130059843541976
+18,86,325.3,"She reads the theatrical page, and she watches television till she's practically blindÑso she's an intellectual.",0.8950728558683023,0.000193205692223275
+18,87,331.2,You know who I'm married to?,0.9218963320082326,0.00020180881607871162
+18,88,333.6,"I'm married to the greatest living undeveloped, undiscovered actress, novelist, psychoanalyst, and all-around goddam unappreciated celebrity-genius in New York.",0.8078077839011938,0.00016322480583647048
+18,89,341.9,"You didn't know that, did you? ",0.9464648702781018,0.000220833519179231
+18,90,343.8,"Christ, it's so funny I could cut my throat.""",0.8373448888417725,0.00017356538173235458
+18,91,346.2,"""In the first place,"" the gray-haired man said, and slowly moved his hand and then caressed a little lock that rested on the girlÕs forehand, ",0.8706546138271939,0.0002156355962495336
+18,92,354.8,"""for a hell of an intelligent guy, you're about as tactless as it's humanly possible to be.""",1.1847243915317476,0.00037051474258442685
+18,93,361.5,"""We're mismated, that's all.",1.0053600711082165,0.00022713197854817846
+18,94,365.6,That's the whole simple story.,1.0504331996468408,0.0002404442069081636
+18,95,367.7,We're just mismated as hell. ,1.2127724763639436,0.0003309004321702669
+18,96,370.4,She doesn't respect me.,1.226321136407515,0.0003515782974857773
+18,97,371.7,"She doesn't even love me, for God's sake. ",1.201040960213516,0.0003332157968650347
+18,98,373.7,"She bought me a suit once,",1.2271664775333937,0.0003370689554234585
+18,99,375.5,with her own money.,1.1257670311039485,0.00029397015792803627
+18,100,377.2,"I tell you about that?""",1.1786127707937823,0.0003419892792480561
+18,101,378.5,"""No, IÑ"" The gray-haired man listened another moment.",1.1445362838917286,0.0003355586231258793
+18,102,381.8,"Then, abruptly, he turned toward the girl. ",1.0702892202778265,0.0002853504362279047
+18,103,384.4,"The look he gave her, though only glancing, fully informed her what was suddenly going on at the other end of the phone. ",1.199241158386514,0.00038805156429124745
+18,104,390.7,"""Now, Arthur, listen. I say this in all sincerity. Will you get undressed and get in bed, like a good guy? And relax? ",0.9753112512781835,0.0002666481393953963
+18,105,399.8,"Joanie will probably be there in about two minutes.""",1.0132176671360325,0.0002604254211423888
+18,106,403.4,"He listened. ""Arthur? You hear me?""",1.091463376417984,0.00027245909251000233
+18,107,407.6,"""Yeah. I hear you.",0.9826048642323201,0.00021487953676246896
+18,108,411.0,Listen. I've kept you awake all night anyway.,0.7942555405441437,0.0001454018914467022
+18,109,415.0,Could I come over to your place for a drink?,0.7807999580325419,0.00013062871566874948
+18,110,417.9,"Would you mind?""",0.8444111030887871,0.00016476473777238265
+18,111,418.8,"The gray-haired man straightened his back and placed the flat of his free hand on the top of his head, and said, ",0.8189935329594922,0.00018742425024604882
+18,112,425.6,"""Now, do you mean?""",0.8185568177191046,0.00016089399585439423
+18,113,427.6,"""Yeah. I mean if it's all right with you.",0.6863460703581832,0.0001006399017317768
+18,114,430.9,I'll only stay a minute.,0.6370894615855698,9.084269893627761e-05
+18,115,432.2,I'd just like to sit down somewhere andÑI don't know.,0.6342793546753568,9.718760283602042e-05
+18,116,436.2,"Would it be all right?""",0.8774537289044022,0.00015578747891042966
+18,117,437.1,"""Yeah, uh,",0.8919994848949143,0.00016472746120244075
+18,118,438.6,"but the point is I don't think you should, Arthur,"" the gray-haired man said, lowering his hand from his head.",0.7461317548345621,0.0001384204339598405
+18,119,445.5,"""I mean you're, you're more than welcome to come,",0.7707404970178446,0.00013101065322026115
+18,120,448.8,but I honestly think you should just sit tight and relax till Joanie waltzes in.,0.7082685753530125,0.00011530805965909163
+18,121,454.0,"What you want to be, you want to be right there on the spot when she waltzes in.",0.6786153883753718,0.00011667638841676986
+18,122,460.3,"Am I right, or not?""",0.7791713075796194,0.00015136753959395696
+18,123,462.4,"""Yeah. I don't know. I swear to God, I don't know.""",0.8087819386835442,0.00018544937696557406
+18,124,467.2,"""Well, I do, I honestly do,"" the gray-haired man said.",0.798253910977105,0.00016996338228630892
+18,125,471.1,"""Look. Why don't you hop in bed now, and relax, and then later, if you feel like it, give me a ring. I mean if you feel like talking.",0.8469940122443322,0.00019334553481903383
+18,126,478.6,And don't worry. That's the main thing. Hear me?,0.9221653291519697,0.0001995733942757131
+18,127,482.0,"Will you do that now?""",1.1239949674898004,0.00023798489606924322
+18,128,483.4,"""All right.""",1.0543666708399335,0.00022188433263492513
+18,129,485.6,"The gray-haired man continued for a moment to hold the phone to his ear, then lowered it into its cradle.",0.8695934007572808,0.00018249618958821046
+18,130,492.2,"""What did he say?"" the girl immediately asked him. ",0.8695934007572808,0.00018249618958821046
+18,131,497.7,"He picked his cigarette out of the ashtrayÑthat is, selected it from an accumulation of smoked and half-smoked cigarettes. He dragged on it and said,",0.8695934007572808,0.00018249618958821046
+18,132,506.9,"""He wanted to come over for a drink.""",0.8695934007572808,0.00018249618958821046
+18,133,509.7,"""God! ",0.8695934007572808,0.00018249618958821046
+18,134,511.0,"What did you say?"" said the girl.",0.8695934007572808,0.00018249618958821046
+18,135,513.4,"""You heard me,"" the gray-haired man said,",0.8695934007572808,0.00018249618958821046
+18,136,516.5,and looked at her.,0.8695934007572808,0.00018249618958821046
+18,137,517.3,"""You were wonderful. Absolutely marvellous,"" the girl said, watching him. ",0.8695934007572808,0.00018249618958821046
+18,138,523.8,"""Well,"" the gray-haired man said, ""it's a tough situation.",0.8695934007572808,0.00018249618958821046
+18,139,527.5,"I don't know how marvelous I was.""",0.8695934007572808,0.00018249618958821046
+18,140,530.0,"""You were, you were wonderful,"" the girl said. ",0.8695934007572808,0.00018249618958821046
+18,141,533.8,"The gray-haired man looked at her. ""Well, it's a very, very tough situation. The guy's obviously going through absoluteÑ""",0.8695934007572808,0.00018249618958821046
+18,142,542.2,The phone suddenly rang.,0.8695934007572808,0.00018249618958821046
+18,143,543.6,"The gray-haired man said ""Christ!""",0.8695934007572808,0.00018249618958821046
+18,144,546.0,but picked it up before the second ring.,0.8695934007572808,0.00018249618958821046
+18,145,548.3,"""Hello?"" he said into it.",0.8695934007572808,0.00018249618958821046
+18,146,550.0,"""Lee? Were you asleep?""",0.8695934007572808,0.00018249618958821046
+18,147,551.6,"""No, uh, no.""",0.8695934007572808,0.00018249618958821046
+18,148,554.0,"""Listen, I just thought you'd want to know. Joanie just barged in.""",0.8695934007572808,0.00018249618958821046
+18,149,558.2,"""What?"" said the gray-haired man,",0.8695934007572808,0.00018249618958821046
+18,150,561.5," and bridged his left hand over his eyes, though the light was behind him.",0.8695934007572808,0.00018249618958821046
+18,151,565.8,"""Yeah, she just barged in. About ten seconds after I spoke to you.",0.8695934007572808,0.00018249618958821046
+18,152,570.2, I just thought I'd give you a ring while she's in the john.,0.8695934007572808,0.00018249618958821046
+18,153,573.8,"Listen, thanks a million, Lee. I mean it.",0.8695934007572808,0.00018249618958821046
+18,154,576.4,"You weren't asleep, were you?""",0.8695934007572808,0.00018249618958821046
+18,155,578.3,"""No, no, I was justÑNo, no,"" the gray-haired man said,",0.8695934007572808,0.00018249618958821046
+18,156,584.2,leaving his fingers bridged over his eyes.,0.8695934007572808,0.00018249618958821046
+18,157,586.5,He cleared his throat.,0.8695934007572808,0.00018249618958821046
+18,158,587.7,"""Yeah. What happened was, apparently Leona got stinking and then had a goddam crying jag, and Bob wanted Joanie to go out and grab a drink with them somewhere.",0.8695934007572806,0.00018249618958821046
+18,159,601.9,"Anyway, so she's home.",0.8695934007572808,0.00018249618958821046
+18,160,603.7,"What a rat race. Honest to God, I think it's this goddamn New York. ",0.8695934007572808,0.00018249618958821046
+18,161,608.0,"What I think maybe we'll do, if everything goes along all right, we'll get ourselves a little place in Connecticut maybe.",0.8695934007572808,0.00018249618958821046
+18,162,614.6," Not too far out, necessarily, but far enough that we can lead a normal goddamn life. ",0.8695934007572808,0.00018249618958821046
+18,163,621.0,"I mean she's crazy about plants and all that stuff. She'd probably go mad if she had a garden, if she had her own goddam garden and stuff.",0.8695934007572808,0.00018249618958821046
+18,164,627.8,Know what I mean? ,0.8695934007572808,0.00018249618958821046
+18,165,629.1,I meanÑexcept youÑwho do we know in New York except a bunch of neurotics?,0.8695934007572808,0.00018249618958821046
+18,166,633.5,It's bound to undermine even a normal person sooner or later. ,0.8695934007572808,0.00018249618958821046
+18,167,637.2,"Know what I mean?""",0.8695934007572808,0.00018249618958821046
+18,168,638.8,"""Listen, Arthur,"" the gray-haired man interrupted,",0.8695934007572808,0.00018249618958821046
+18,169,642.6,"taking his hand away from his face,",0.8695934007572808,0.00018249618958821046
+18,170,644.1,"""I have a helluva headache all of a sudden. I don't know where I got the, the bloody thing from.",0.8695934007572808,0.00018249618958821046
+18,171,650.0,You mind if we cut this short?,0.8695934007572808,0.00018249618958821046
+18,172,651.8,"I'll talk to you in the morningÑall right?"" He listened for another moment, then hung up.",0.8695934007572808,0.00018249618958821046
+18,173,656.3,"Again the girl immediately spoke to him, but he didn't answer her.",0.8695934007572808,0.00018249618958821046
+18,174,661.0,"He picked a burning cigaretteÑthe girl'sÑout of the ashtray and started to bring it to his mouth,",0.8695934007572808,0.00018249618958821046
+18,175,665.5,but it slipped out of his fingers. ,0.8695934007572808,0.00018249618958821046
+18,176,667.3,"The girl tried to help him retrieve it before anything was burned,",0.8695934007572808,0.00018249618958821046
+18,177,670.2,"but he told her to just sit still, for Chrissake,",0.8695934007572808,0.00018249618958821046
+18,178,673.5,and she pulled back her hand.,0.8695934007572808,0.00018249618958821046
