@@ -67,3 +67,76 @@ Layer,Network,r_matched,r_swapped,delta_r,p_value
 24,VisualA,-0.0017965799126111795,-0.0018838564467256154,8.727653411443578e-05,0.8697197603316595
 24,VisualB,0.009481123990031759,0.009052991755489492,0.00042813223454226686,0.4181158348339389
 24,VisualC,0.0035126735377571886,0.0025129272748688246,0.0009997462628883653,0.04123336042081052
+
+
+L06 | Net: Aud          | Matched r: 0.0065 | Swapped r: 0.0061 | Delta r: +0.0003 | p: 0.2293
+L06 | Net: ContA        | Matched r: 0.0129 | Swapped r: 0.0130 | Delta r: -0.0001 | p: 0.3477
+L06 | Net: ContB        | Matched r: 0.0032 | Swapped r: 0.0033 | Delta r: -0.0000 | p: 0.8105
+L06 | Net: ContC        | Matched r: 0.0119 | Swapped r: 0.0119 | Delta r: -0.0000 | p: 0.9031
+L06 | Net: DefaultA     | Matched r: -0.0029 | Swapped r: -0.0029 | Delta r: +0.0000 | p: 0.9666
+L06 | Net: DefaultB     | Matched r: -0.0013 | Swapped r: -0.0013 | Delta r: +0.0000 | p: 0.8867
+L06 | Net: DefaultC     | Matched r: 0.0143 | Swapped r: 0.0144 | Delta r: -0.0001 | p: 0.2117
+L06 | Net: DorsAttnA    | Matched r: 0.0074 | Swapped r: 0.0074 | Delta r: +0.0000 | p: 0.8040
+L06 | Net: DorsAttnB    | Matched r: 0.0052 | Swapped r: 0.0051 | Delta r: +0.0001 | p: 0.3853
+L06 | Net: Language     | Matched r: 0.0005 | Swapped r: 0.0004 | Delta r: +0.0001 | p: 0.2781
+L06 | Net: SalVenAttnA  | Matched r: 0.0070 | Swapped r: 0.0071 | Delta r: -0.0001 | p: 0.3377
+L06 | Net: SalVenAttnB  | Matched r: 0.0052 | Swapped r: 0.0053 | Delta r: -0.0001 | p: 0.0845
+L06 | Net: SomMotA      | Matched r: 0.0084 | Swapped r: 0.0084 | Delta r: -0.0000 | p: 0.5847
+L06 | Net: SomMotB      | Matched r: 0.0054 | Swapped r: 0.0053 | Delta r: +0.0001 | p: 0.5563
+L06 | Net: VisualA      | Matched r: 0.0134 | Swapped r: 0.0133 | Delta r: +0.0001 | p: 0.6408
+L06 | Net: VisualB      | Matched r: 0.0142 | Swapped r: 0.0140 | Delta r: +0.0002 | p: 0.2195
+L06 | Net: VisualC      | Matched r: 0.0078 | Swapped r: 0.0076 | Delta r: +0.0002 | p: 0.3171
+
+L12 | Net: Aud          | Matched r: -0.0094 | Swapped r: -0.0094 | Delta r: +0.0000 | p: 0.9873
+L12 | Net: ContA        | Matched r: 0.0063 | Swapped r: 0.0064 | Delta r: -0.0001 | p: 0.6621
+L12 | Net: ContB        | Matched r: -0.0014 | Swapped r: -0.0017 | Delta r: +0.0002 | p: 0.2552
+L12 | Net: ContC        | Matched r: 0.0103 | Swapped r: 0.0098 | Delta r: +0.0005 | p: 0.2087
+L12 | Net: DefaultA     | Matched r: -0.0051 | Swapped r: -0.0051 | Delta r: -0.0000 | p: 0.9423
+L12 | Net: DefaultB     | Matched r: -0.0041 | Swapped r: -0.0041 | Delta r: +0.0000 | p: 0.9351
+L12 | Net: DefaultC     | Matched r: 0.0070 | Swapped r: 0.0070 | Delta r: +0.0001 | p: 0.7889
+L12 | Net: DorsAttnA    | Matched r: 0.0009 | Swapped r: 0.0012 | Delta r: -0.0003 | p: 0.2173
+L12 | Net: DorsAttnB    | Matched r: 0.0051 | Swapped r: 0.0052 | Delta r: -0.0001 | p: 0.6389
+L12 | Net: Language     | Matched r: -0.0029 | Swapped r: -0.0033 | Delta r: +0.0004 | p: 0.3798
+L12 | Net: SalVenAttnA  | Matched r: 0.0036 | Swapped r: 0.0036 | Delta r: +0.0000 | p: 0.8959
+L12 | Net: SalVenAttnB  | Matched r: 0.0032 | Swapped r: 0.0031 | Delta r: +0.0001 | p: 0.5435
+L12 | Net: SomMotA      | Matched r: 0.0079 | Swapped r: 0.0081 | Delta r: -0.0001 | p: 0.5413
+L12 | Net: SomMotB      | Matched r: 0.0126 | Swapped r: 0.0128 | Delta r: -0.0002 | p: 0.2808
+L12 | Net: VisualA      | Matched r: 0.0003 | Swapped r: 0.0009 | Delta r: -0.0005 | p: 0.0909
+L12 | Net: VisualB      | Matched r: 0.0091 | Swapped r: 0.0094 | Delta r: -0.0004 | p: 0.2405
+L12 | Net: VisualC      | Matched r: 0.0036 | Swapped r: 0.0042 | Delta r: -0.0006 | p: 0.1023
+
+L18 | Net: Aud          | Matched r: -0.0062 | Swapped r: -0.0059 | Delta r: -0.0003 | p: 0.5670
+L18 | Net: ContA        | Matched r: -0.0004 | Swapped r: -0.0003 | Delta r: -0.0001 | p: 0.7799
+L18 | Net: ContB        | Matched r: -0.0042 | Swapped r: -0.0041 | Delta r: -0.0001 | p: 0.8001
+L18 | Net: ContC        | Matched r: 0.0067 | Swapped r: 0.0074 | Delta r: -0.0007 | p: 0.1237
+L18 | Net: DefaultA     | Matched r: -0.0066 | Swapped r: -0.0063 | Delta r: -0.0003 | p: 0.3369
+L18 | Net: DefaultB     | Matched r: -0.0061 | Swapped r: -0.0059 | Delta r: -0.0002 | p: 0.5646
+L18 | Net: DefaultC     | Matched r: 0.0043 | Swapped r: 0.0045 | Delta r: -0.0002 | p: 0.3963
+L18 | Net: DorsAttnA    | Matched r: -0.0067 | Swapped r: -0.0063 | Delta r: -0.0004 | p: 0.2391
+L18 | Net: DorsAttnB    | Matched r: -0.0018 | Swapped r: -0.0017 | Delta r: -0.0001 | p: 0.8010
+L18 | Net: Language     | Matched r: -0.0079 | Swapped r: -0.0073 | Delta r: -0.0006 | p: 0.1628
+L18 | Net: SalVenAttnA  | Matched r: -0.0007 | Swapped r: -0.0008 | Delta r: +0.0001 | p: 0.8019
+L18 | Net: SalVenAttnB  | Matched r: -0.0033 | Swapped r: -0.0033 | Delta r: -0.0000 | p: 0.9887
+L18 | Net: SomMotA      | Matched r: -0.0026 | Swapped r: -0.0027 | Delta r: +0.0001 | p: 0.7768
+L18 | Net: SomMotB      | Matched r: 0.0042 | Swapped r: 0.0039 | Delta r: +0.0003 | p: 0.3148
+L18 | Net: VisualA      | Matched r: -0.0044 | Swapped r: -0.0037 | Delta r: -0.0006 | p: 0.1441
+L18 | Net: VisualB      | Matched r: 0.0022 | Swapped r: 0.0017 | Delta r: +0.0005 | p: 0.3771
+L18 | Net: VisualC      | Matched r: 0.0014 | Swapped r: 0.0017 | Delta r: -0.0004 | p: 0.5388
+
+L24 | Net: Aud          | Matched r: 0.0019 | Swapped r: 0.0020 | Delta r: -0.0001 | p: 0.8153
+L24 | Net: ContA        | Matched r: 0.0043 | Swapped r: 0.0042 | Delta r: +0.0001 | p: 0.7582
+L24 | Net: ContB        | Matched r: -0.0021 | Swapped r: -0.0022 | Delta r: +0.0001 | p: 0.6316
+L24 | Net: ContC        | Matched r: 0.0117 | Swapped r: 0.0121 | Delta r: -0.0004 | p: 0.2928
+L24 | Net: DefaultA     | Matched r: -0.0068 | Swapped r: -0.0071 | Delta r: +0.0003 | p: 0.2904
+L24 | Net: DefaultB     | Matched r: -0.0072 | Swapped r: -0.0069 | Delta r: -0.0003 | p: 0.2390
+L24 | Net: DefaultC     | Matched r: 0.0069 | Swapped r: 0.0069 | Delta r: +0.0000 | p: 0.9538
+L24 | Net: DorsAttnA    | Matched r: -0.0060 | Swapped r: -0.0060 | Delta r: +0.0001 | p: 0.7286
+L24 | Net: DorsAttnB    | Matched r: -0.0000 | Swapped r: 0.0002 | Delta r: -0.0002 | p: 0.4601
+L24 | Net: Language     | Matched r: -0.0075 | Swapped r: -0.0073 | Delta r: -0.0002 | p: 0.4861
+L24 | Net: SalVenAttnA  | Matched r: 0.0027 | Swapped r: 0.0029 | Delta r: -0.0002 | p: 0.5556
+L24 | Net: SalVenAttnB  | Matched r: 0.0012 | Swapped r: 0.0012 | Delta r: +0.0001 | p: 0.7625
+L24 | Net: SomMotA      | Matched r: 0.0001 | Swapped r: 0.0005 | Delta r: -0.0003 | p: 0.3870
+L24 | Net: SomMotB      | Matched r: 0.0017 | Swapped r: 0.0019 | Delta r: -0.0001 | p: 0.8046
+L24 | Net: VisualA      | Matched r: -0.0018 | Swapped r: -0.0019 | Delta r: +0.0001 | p: 0.8697
+L24 | Net: VisualB      | Matched r: 0.0095 | Swapped r: 0.0091 | Delta r: +0.0004 | p: 0.4181
+L24 | Net: VisualC      | Matched r: 0.0035 | Swapped r: 0.0025 | Delta r: +0.0010 | p: 0.0412
