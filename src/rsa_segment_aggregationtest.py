@@ -1,0 +1,153 @@
+import numpy as np
+import pandas as pd
+from pathlib import Path
+import warnings
+warnings.filterwarnings("ignore")
+
+import matplotlib
+matplotlib.use('Agg')
+import matplotlib.pyplot as plt
+import seaborn as sns
+from scipy.stats import spearmanr, rankdata
+from statsmodels.stats.multitest import multipletests
+
+BASE_DIR = Path(__file__).resolve().parent
+
+def find_path(filename):
+    for p in [BASE_DIR / filename, BASE_DIR / "data" / filename]:
+        if p.exists():
+            return p
+    matches = list(BASE_DIR.rglob(filename))
+    if matches:
+        return matches[0]
+    raise FileNotFoundError(f"Could not locate '{filename}' in {BASE_DIR}")
+
+def load_subject_ids(file_path):
+    with open(file_path, "r") as f:
+        content = f.read()
+    import re
+    return sorted(list(set(re.findall(r"sub-\d+", content))))
+
+# 1. Load Segment Timestamps from CSV
+csv_path = find_path("word_annotations_exact_timing.csv")
+df_annot = pd.read_csv(csv_path)
+
+# Extract unique segments and their start/end TRs
+unique_segs = df_annot.drop_duplicates(subset=["segment_onset_seconds"]).copy()
+unique_segs = unique_segs.sort_values("segment_onset_seconds").reset_index(drop=True)
+
+TR_DUR = 1.5
+TOTAL_TRS = 475
+
+seg_bounds = []
+for idx, row in unique_segs.iterrows():
+    onset = row["segment_onset_seconds"] - 3.0
+    if idx < len(unique_segs) - 1:
+        offset = unique_segs.loc[idx + 1, "segment_onset_seconds"]
+    else:
+        offset = onset + 4.0
+        
+    start_tr = int(np.floor(onset / TR_DUR))
+    end_tr = int(np.ceil(offset / TR_DUR))
+    start_tr = min(max(0, start_tr), TOTAL_TRS - 1)
+    end_tr = min(max(start_tr + 1, end_tr), TOTAL_TRS)
+    seg_bounds.append((start_tr, end_tr))
+
+N_SEGMENTS = len(seg_bounds)
+print(f"Aggregating into {N_SEGMENTS} clause/narrative segments...")
+
+# 2. Setup Subjects and Networks
+affair_subs = load_subject_ids(find_path("affair_ids.txt"))
+paranoia_subs = load_subject_ids(find_path("paranoia_ids.txt"))
+net_dir = find_path("03_network_data_native")
+
+all_files = list(net_dir.glob("*.npy"))
+sample_sub = affair_subs[0]
+net_names = sorted(list(set([
+    f.name.replace(f"{sample_sub}_", "").replace("_network_data.npy", "")
+    for f in all_files if f.name.startswith(sample_sub)
+])))
+
+TARGET_LAYERS = [6, 12, 18, 24]
+N_PERMUTATIONS = 1000
+rng = np.random.default_rng(42)
+
+def generate_fourier_surrogates(signal, n_perm=N_PERMUTATIONS, rng=rng):
+    n = len(signal)
+    fft_val = np.fft.rfft(signal)
+    amplitude = np.abs(fft_val)
+    phases = rng.uniform(-np.pi, np.pi, size=(n_perm, len(fft_val)))
+    phases[:, 0] = 0.0
+    if n % 2 == 0:
+        phases[:, -1] = 0.0
+    surrogates_fft = amplitude[None, :] * np.exp(1j * phases)
+    return np.fft.irfft(surrogates_fft, n=n, axis=1)
+
+results_seg = []
+
+# 3. Process Segment-Level RSA
+for lyr in TARGET_LAYERS:
+    affair_X = np.load(BASE_DIR / f"affair_tr_features_layer{lyr}.npy")
+    paranoia_X = np.load(BASE_DIR / f"paranoia_tr_features_layer{lyr}.npy")
+    
+    # Downsample TR features to Segment vectors
+    affair_seg_X = np.array([affair_X[s:e].mean(axis=0) for s, e in seg_bounds])
+    paranoia_seg_X = np.array([paranoia_X[s:e].mean(axis=0) for s, e in seg_bounds])
+    
+    norm_aff = np.linalg.norm(affair_seg_X, axis=1, keepdims=True)
+    norm_par = np.linalg.norm(paranoia_seg_X, axis=1, keepdims=True)
+    norm_aff[norm_aff == 0] = 1e-8
+    norm_par[norm_par == 0] = 1e-8
+    
+    d_model_seg = 1.0 - np.sum((affair_seg_X / norm_aff) * (paranoia_seg_X / norm_par), axis=1)
+    
+    d_model_surr = generate_fourier_surrogates(d_model_seg, n_perm=N_PERMUTATIONS)
+    ranks_surr = np.apply_along_axis(rankdata, 1, d_model_surr)
+    r_surr_std = (ranks_surr - np.mean(ranks_surr, axis=1, keepdims=True)) / np.std(ranks_surr, axis=1, keepdims=True)
+    
+    for net in net_names:
+        affair_Y = [np.load(net_dir / f"{sub}_{net}_network_data.npy").T for sub in affair_subs if (net_dir / f"{sub}_{net}_network_data.npy").exists()]
+        paranoia_Y = [np.load(net_dir / f"{sub}_{net}_network_data.npy").T for sub in paranoia_subs if (net_dir / f"{sub}_{net}_network_data.npy").exists()]
+        
+        mean_aff = np.mean(np.array(affair_Y), axis=0)
+        mean_par = np.mean(np.array(paranoia_Y), axis=0)
+        
+        # Downsample BOLD signals to Segment resolution
+        mean_aff_seg = np.array([mean_aff[s:e].mean(axis=0) for s, e in seg_bounds])
+        mean_par_seg = np.array([mean_par[s:e].mean(axis=0) for s, e in seg_bounds])
+        
+        norm_ya = np.linalg.norm(mean_aff_seg, axis=1, keepdims=True)
+        norm_yp = np.linalg.norm(mean_par_seg, axis=1, keepdims=True)
+        norm_ya[norm_ya == 0] = 1e-8
+        norm_yp[norm_yp == 0] = 1e-8
+        
+        d_brain_seg = 1.0 - np.sum((mean_aff_seg / norm_ya) * (mean_par_seg / norm_yp), axis=1)
+        
+        rho_obs, p_param = spearmanr(d_model_seg, d_brain_seg)
+        
+        ranks_brain = rankdata(d_brain_seg)
+        r_brain_std = (ranks_brain - np.mean(ranks_brain)) / np.std(ranks_brain)
+        rho_null = np.mean(r_surr_std * r_brain_std[None, :], axis=1)
+        
+        p_empirical = (1.0 + np.sum(np.abs(rho_null) >= np.abs(rho_obs))) / (N_PERMUTATIONS + 1.0)
+        
+        results_seg.append({
+            "Layer": lyr,
+            "Network": net,
+            "spearman_rho": rho_obs,
+            "p_parametric": p_param,
+            "p_empirical": p_empirical
+        })
+
+df_res = pd.DataFrame(results_seg)
+rej, p_fdr, _, _ = multipletests(df_res["p_empirical"], alpha=0.05, method="fdr_bh")
+df_res["p_fdr"] = p_fdr
+df_res["sig_fdr"] = rej
+
+out_csv = BASE_DIR / "data/rsa_segment_aggregation_results75.csv"
+if not out_csv.parent.exists():
+    out_csv = BASE_DIR / "rsa_segment_aggregation_results75.csv"
+df_res.to_csv(out_csv, index=False)
+print(f"\nSaved Segment-Level RSA results to {out_csv}")
+print(f"FDR Significant count (q < 0.05): {rej.sum()} / {len(df_res)}")
+print(df_res[df_res["sig_fdr"]])
